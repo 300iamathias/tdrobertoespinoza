@@ -8,7 +8,6 @@ import { SocialIcons } from "@/components/card/SocialIcons";
 import { SaveContactButton } from "@/components/card/SaveContactButton";
 import { AboutSection } from "@/components/card/AboutSection";
 import { Footer } from "@/components/card/Footer";
-import { DevDownloadButton } from "@/components/card/DevDownloadButton";
 import { cardConfig } from "@/data/card";
 
 export default function Home() {
@@ -96,8 +95,6 @@ export default function Home() {
         </div>
       </main>
 
-      {/* Botón flotante de descarga (solo desarrollo) */}
-      <DevDownloadButton />
 
       {/* Footer sticky */}
       <Footer />

@@ -54,16 +54,6 @@ export function Footer() {
           <ExternalLink className="w-3 h-3 text-white/40 group-hover:text-[#FFD700] transition-colors" />
         </Link>
 
-        {/* Link directo jimbra.net */}
-        <Link
-          href="https://jimbra.net"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-[10px] text-white/40 hover:text-[#FFD700] transition-colors font-mono"
-        >
-          www.jimbra.net
-        </Link>
-
         {/* Copyright */}
         <p className="text-[10px] text-white/30">
           © {year} {cardConfig.name}. Todos los derechos reservados.
