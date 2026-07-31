@@ -13,7 +13,6 @@ export function SocialIcons() {
   const socials = [
     { name: "LinkedIn", url: cardConfig.social.linkedin, icon: "Linkedin" },
     { name: "Instagram", url: cardConfig.social.instagram, icon: "Instagram" },
-    { name: "Twitter", url: cardConfig.social.twitter, icon: "Twitter" },
     { name: "TikTok", url: cardConfig.social.tiktok, icon: "Music" },
     { name: "Facebook", url: cardConfig.social.facebook, icon: "Facebook" },
     { name: "Email", url: `mailto:${cardConfig.email}`, icon: "Mail" },

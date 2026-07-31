@@ -29,17 +29,17 @@ export const cardConfig = {
   whatsapp: "0980059867",
   whatsappMessage: "Hola Roberto, vi tu tarjeta digital y me gustaría conversar con usted.",
   phoneDisplay: "+593 98 005 9867",
-  email: "roberto.espinoza@periodista.ec",
+  email: "respinozamogro@gmail.com",
   website: "https://respinoza.jimbra.net",
   websiteDisplay: "respinoza.jimbra.net",
 
   // Redes sociales (placeholders hasta que Roberto envíe los reales)
   social: {
-    linkedin: "https://linkedin.com/in/roberto-espinoza",
-    instagram: "https://instagram.com/roberto.espinoza",
-    twitter: "https://twitter.com/respinoza",
-    tiktok: "https://tiktok.com/@roberto.espinoza",
-    facebook: "https://facebook.com/roberto.espinoza.periodista",
+    linkedin: "https://www.linkedin.com/in/roberto-espinoza-mogro-9a7198b9/",
+    instagram: "https://www.instagram.com/respinozamogro",
+    
+    tiktok: "https://tiktok.com/@respinozamogro",
+    facebook: "https://www.facebook.com/share/1HE9xtkBzN/",
   },
 
   // Lista de botones de enlace principales
@@ -59,9 +59,9 @@ export const cardConfig = {
     },
     {
       label: "Enviar Email",
-      url: "mailto:roberto.espinoza@periodista.ec?subject=Contacto%20desde%20tarjeta%20digital",
+      url: "mailto:respinozamogro@gmail.com?subject=Contacto%20desde%20tarjeta%20digital",
       icon: "Mail",
-      description: "roberto.espinoza@periodista.ec",
+      description: "respinozamogro@gmail.com",
     },
     {
       label: "Sitio web / Blog",
@@ -71,31 +71,26 @@ export const cardConfig = {
     },
     {
       label: "LinkedIn",
-      url: "https://linkedin.com/in/roberto-espinoza",
+      url: "https://www.linkedin.com/in/roberto-espinoza-mogro-9a7198b9/",
       icon: "Linkedin",
       description: "Perfil profesional",
     },
     {
       label: "Instagram",
-      url: "https://instagram.com/roberto.espinoza",
+      url: "https://www.instagram.com/respinozamogro",
       icon: "Instagram",
-      description: "@roberto.espinoza",
+      description: "@respinozamogro",
     },
-    {
-      label: "Twitter / X",
-      url: "https://twitter.com/respinoza",
-      icon: "Twitter",
-      description: "@respinoza",
-    },
+    
     {
       label: "TikTok",
-      url: "https://tiktok.com/@roberto.espinoza",
+      url: "https://tiktok.com/@respinozamogro",
       icon: "Music",
-      description: "@roberto.espinoza",
+      description: "@respinozamogro",
     },
     {
       label: "Facebook",
-      url: "https://facebook.com/roberto.espinoza.periodista",
+      url: "https://www.facebook.com/share/1HE9xtkBzN/",
       icon: "Facebook",
       description: "Página profesional",
     },
@@ -150,7 +145,7 @@ export const cardConfig = {
   vcard: {
     fn: "Roberto Espinoza",
     tel: "+593980059867",
-    email: "roberto.espinoza@periodista.ec",
+    email: "respinozamogro@gmail.com",
     url: "https://respinoza.jimbra.net",
     org: "Periodista Profesional",
     role: "Periodista / Comunicador Estratégico",
