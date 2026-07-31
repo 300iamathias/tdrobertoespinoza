@@ -2,7 +2,6 @@ import { AnimatedBackground } from "@/components/card/AnimatedBackground";
 import { ProfileHeader } from "@/components/card/ProfileHeader";
 import { AnimatedQuote } from "@/components/card/AnimatedQuote";
 import { LinkButton } from "@/components/card/LinkButton";
-import { ServicesSection } from "@/components/card/ServicesSection";
 import { QRCodeSection } from "@/components/card/QRCodeSection";
 import { SocialIcons } from "@/components/card/SocialIcons";
 import { SaveContactButton } from "@/components/card/SaveContactButton";
@@ -76,11 +75,6 @@ export default function Home() {
           {/* Sobre mí */}
           <div className="animate-fade-up" style={{ animationDelay: "0.15s" }}>
             <AboutSection />
-          </div>
-
-          {/* Servicios */}
-          <div className="animate-fade-up" style={{ animationDelay: "0.2s" }}>
-            <ServicesSection />
           </div>
 
           {/* QR Code */}

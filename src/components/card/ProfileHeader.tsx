@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { BadgeCheck, MapPin } from "lucide-react";
+import { BadgeCheck } from "lucide-react";
 import { cardConfig } from "@/data/card";
 
 /**
@@ -73,20 +73,18 @@ export function ProfileHeader() {
         {cardConfig.title}
       </p>
 
-      {/* Ubicación + estado */}
-      <div className="mt-3 flex flex-wrap items-center justify-center gap-2 text-xs text-white/60">
-        <span className="inline-flex items-center gap-1">
-          <MapPin className="w-3.5 h-3.5 text-[#FFD700]/80" />
-          {cardConfig.location}
+      {/* Bio */}
+      <p className="mt-3 text-sm text-white/70 max-w-[280px] leading-relaxed">
+        {cardConfig.bio}
+      </p>
+
+      {/* Estado disponible */}
+      <div className="mt-2 flex items-center justify-center gap-1.5 text-xs text-white/60">
+        <span className="relative flex h-2 w-2">
+          <span className="absolute inline-flex h-full w-full rounded-full bg-green-500/70 animate-ping" />
+          <span className="relative inline-flex rounded-full h-2 w-2 bg-green-500" />
         </span>
-        <span className="text-white/30">•</span>
-        <span className="inline-flex items-center gap-1.5">
-          <span className="relative flex h-2 w-2">
-            <span className="absolute inline-flex h-full w-full rounded-full bg-green-500/70 animate-ping" />
-            <span className="relative inline-flex rounded-full h-2 w-2 bg-green-500" />
-          </span>
-          Disponible para proyectos
-        </span>
+        Disponible para proyectos
       </div>
     </header>
   );

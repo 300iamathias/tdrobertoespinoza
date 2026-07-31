@@ -16,7 +16,6 @@ export function SocialIcons() {
     { name: "TikTok", url: cardConfig.social.tiktok, icon: "Music" },
     { name: "Facebook", url: cardConfig.social.facebook, icon: "Facebook" },
     { name: "Email", url: `mailto:${cardConfig.email}`, icon: "Mail" },
-    { name: "Web", url: cardConfig.website, icon: "Globe" },
   ];
 
   return (

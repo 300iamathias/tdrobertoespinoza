@@ -12,14 +12,14 @@ export type LinkItem = {
 };
 
 export const cardConfig = {
-  name: "Roberto Espinoza",
+  name: "Roberto Espinoza Mogro",
   firstName: "Roberto",
-  lastName: "Espinoza",
+  lastName: "Espinoza Mogro",
   title: "✦ Periodista Profesional ✦",
+  bio: "Periodista profesional en Guayaquil, Ecuador. Especialista en comunicación estratégica y contenido digital.",
   quote:
     "La excelencia es mi estándar, la verdad es mi misión y la palabra es mi herramienta.",
   profession: "Periodista Profesional",
-  location: "Guayaquil, Ecuador",
 
   // Foto de perfil (versión cuadrada recortada)
   profileImage: "/images/roberto-profile-square.jpg",
@@ -63,12 +63,7 @@ export const cardConfig = {
       icon: "Mail",
       description: "respinozamogro@gmail.com",
     },
-    {
-      label: "Sitio web / Blog",
-      url: "https://respinoza.jimbra.net",
-      icon: "Globe",
-      description: "respinoza.jimbra.net",
-    },
+    
     {
       label: "LinkedIn",
       url: "https://www.linkedin.com/in/roberto-espinoza-mogro-9a7198b9/",
@@ -95,42 +90,7 @@ export const cardConfig = {
       description: "Página profesional",
     },
   ] as LinkItem[],
-
-  // Servicios que ofrece
-  services: [
-    {
-      title: "Redacción y edición de artículos",
-      desc: "Artículos, columnas de opinión, reportajes y entrevistas con rigor periodístico.",
-      icon: "PenLine",
-    },
-    {
-      title: "Comunicación estratégica",
-      desc: "Asesoría integral de comunicación para empresas, marcas y figuras públicas.",
-      icon: "Megaphone",
-    },
-    {
-      title: "Marketing digital y contenidos",
-      desc: "Estrategias de contenido multicanal con foco en resultados medibles.",
-      icon: "TrendingUp",
-    },
-    {
-      title: "Consultoría en medios",
-      desc: "Entrenamiento para entrevistas, manejo de crisis y relaciones con la prensa.",
-      icon: "Newspaper",
-    },
-    {
-      title: "Cobertura de eventos",
-      desc: "Reporteo en vivo, crónicas y cobertura especializada de eventos.",
-      icon: "Camera",
-    },
-    {
-      title: "Producción de contenido multimedia",
-      desc: "Podcasts, videos, infografías y piezas para redes sociales.",
-      icon: "Clapperboard",
-    },
-  ],
-
-  // Sección "Sobre mí"
+// Sección "Sobre mí"
   about: [
     "Periodista profesional con amplia trayectoria en medios de comunicación escritos, radiales y digitales del Ecuador.",
     "Especialista en comunicación estratégica, análisis de actualidad y producción de contenido periodístico de alto impacto.",
@@ -139,7 +99,7 @@ export const cardConfig = {
 
   // QR
   qrUrl: "https://respinoza.jimbra.net",
-  qrLabel: "Escanea mi QR",
+  qrLabel: "Escanea para guardar mi contacto",
 
   // vCard
   vcard: {
